@@ -8,6 +8,9 @@
     <title>Document</title>
 </head>
 <body>
-11
+<a href="ali">ista</a>
+<br>
+<a href="{{route('ali',['id'=>3212,'name'=>'ali','city'=>'mashhad','age'=>32])}}">php</a>
+
 </body>
 </html>

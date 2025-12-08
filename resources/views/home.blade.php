@@ -9,7 +9,5 @@
 </head>
 <body>
 <h1>sad</h1>
-echo "ali";
-
 </body>
 </html>
