@@ -8,9 +8,9 @@
     <title>Document</title>
 </head>
 <body>
-<a href="{{route('s')}}">ista</a>
+{{--<a href="{{route('s')}}">ista</a>--}}
 <br>
-<a href="{{route('ali',['id'=>3212,'name'=>'ali','city'=>'mashhad','age'=>32])}}">php</a>
+{{--<a href="{{route('ali',['id'=>3212,'name'=>'ali','city'=>'mashhad','age'=>32])}}">php</a>--}}
 
 </body>
 </html>
