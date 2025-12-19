@@ -36,10 +36,10 @@ Route::get('contorll', [\App\Http\Controllers\homecontorller::class, 'index'])->
 
 Route::prefix('admin')->group([function () {
 
-    Route::get('Add_Admin',[\App\Http\Controllers\homecontorller::class, 'Add_Admin'])->name('Add_Admin');
+    Route::get('Add_Admin', [\App\Http\Controllers\homecontorller::class, 'Add_Admin'])->name('Add_Admin');
     Route::put('Edit_Admin', [\App\Http\Controllers\homecontorller::class, 'Edit_Admin'])->name('Edit_Admin');
-    Route::get('Delete_Admin',[\App\Http\Controllers\homecontorller::class, 'Delete_Admin'])->name('Delete_Admin');
-    Route::resource('category',\App\Http\Controllers\admin\CategoryController::class);
+    Route::get('Delete_Admin', [\App\Http\Controllers\homecontorller::class, 'Delete_Admin'])->name('Delete_Admin');
+    Route::resource('category', \App\Http\Controllers\admin\CategoryController::class);
 
 }]);
 Route::get('register', function () {
