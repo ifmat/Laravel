@@ -54,10 +54,16 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
-});
+})->name('/');
 Route::get('/home', function () {
     return view('home');
 });
-Route::get('/ali', function () {
+Route::get('/home', function () {
     return view('home');
-});
+})->name('home');
+Route::get('/product', function () {
+    return 'product';
+})->name('product');
+Route::get('/list_user', function () {
+    return 'list_user';
+})->name('list_user');
